@@ -1,5 +1,5 @@
 ### Hi, I'm Priscilla 👋
-AI engineer and data scientist. MSc Computer Science (AI), University of Kent, Distinction.
+AI/ML Engineer. MSc Computer Science (AI), University of Kent, Distinction.
 
 I like taking a messy, real problem and using data to build something that solves it.
 
